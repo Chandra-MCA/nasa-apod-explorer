@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+nasa:
+  apod-url: https://api.nasa.gov/planetary/apod
+  api-key: ${NASA_API_KEY:DEMO_KEY}
+
+spring:
+  cache:
+    type: caffeine
+
+cache:
+  apod:
+    ttl-seconds: 3600
+    max-size: 500
+
+# logging.level.org.springframework.web=DEBUG
